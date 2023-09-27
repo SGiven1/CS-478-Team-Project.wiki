@@ -66,9 +66,35 @@ Present tomorrow on the 13th. Begin next steps for development per instructor gu
 September 20, 2023
 
 ## Duration:
-6:OO PM - 
+6:OO PM - 7:15 PM
 
 ## Absent:
+None
+
+## Meeting Summary:
+Started formulating our user stories and pushed about 1/3 of them.
+### Completed:
+Pushed 1/3 of the user stories written in the meeting.
+### Next Steps:
+Push the rest of the user stories in the next team meeting.
+
+#Meeting #6 Date:
+September 27, 2023
+
+##Duration:
+6:00 PM - 
+
+##Absent:
+
+## Meeting Summary:
+### Completed:
+### Next Steps:
+
+#Meeting #7 Date:
+
+##Duration:
+
+##Absent:
 
 ## Meeting Summary:
 ### Completed:
