@@ -82,13 +82,17 @@ Push the rest of the user stories in the next team meeting.
 September 27, 2023
 
 ##Duration:
-6:00 PM - 
+6:00 PM - 7:00 PM
 
 ##Absent:
+None
 
 ## Meeting Summary:
+We pushed the rest of the User Stories from our Google Doc we had previously created.
 ### Completed:
+All User Stories are updated.
 ### Next Steps:
+Create our UMLs in the next meeting and potentially create a timeline in GitHub.
 
 #Meeting #7 Date:
 
