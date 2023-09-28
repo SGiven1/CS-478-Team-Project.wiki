@@ -78,13 +78,13 @@ Pushed 1/3 of the user stories written in the meeting.
 ### Next Steps:
 Push the rest of the user stories in the next team meeting.
 
-#Meeting #6 Date:
+# Meeting #6 Date:
 September 27, 2023
 
-##Duration:
+## Duration:
 6:00 PM - 7:00 PM
 
-##Absent:
+## Absent:
 None
 
 ## Meeting Summary:
@@ -94,11 +94,11 @@ All User Stories are updated.
 ### Next Steps:
 Create our UMLs in the next meeting and potentially create a timeline in GitHub.
 
-#Meeting #7 Date:
+# Meeting #7 Date:
 
-##Duration:
+## Duration:
 
-##Absent:
+## Absent:
 
 ## Meeting Summary:
 ### Completed:
