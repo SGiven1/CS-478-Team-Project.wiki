@@ -1,3 +1,6 @@
+## UI Mockup
+![image](https://github.com/SGiven1/CS-478-Team-Project/assets/142864531/2a5ae4ea-c25b-4a9e-80a3-47e88ac60014)
+
 ## Use Case
 ![usecase (1)](https://github.com/SGiven1/CS-478-Team-Project/assets/142864531/957239dc-3b78-4713-aa61-fde07eedb919)
 
